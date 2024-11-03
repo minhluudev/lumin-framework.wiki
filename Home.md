@@ -1,1 +1,2 @@
-Welcome to the php-mvc-lite wiki!
+Welcome to the lumin-framework wiki!
+
